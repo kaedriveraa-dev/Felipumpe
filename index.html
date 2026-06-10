@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feli pumpe</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="corazones"></div>
+
+    <header>
+        <h1>Feliz cumpleaños mi vida</h1>
+        <p>Hice lo que pude jeje</p>
+    </header>
+
+    <section class="carta">
+
+        <h2>💌</h2>
+
+        <p>
+            Bebito hoy es un sumamente importante, pues tu existencia en este mundo y tu presencia en mi vida es algo por lo que le estaré agradecida infinitamente con la vida.
+            ERES mi persona favorita porque eres un hombre, novio, hermano, hijo y amigo increible, todo el esfuerzo que pones en las cosas que haces rendirá sus frutos y en este nuevo año de vida verás que así será :3
+        </p>
+        <button onclick="mostrarMensaje()">Presiona aquí</button>
+        <script>
+
+    function mostrarMensaje() {
+
+        const mensaje = document.getElementById("mensajeOculto");
+
+        if (mensaje.style.display === "block") {
+            mensaje.style.display = "none";
+        } else {
+            mensaje.style.display = "block";
+        }
+
+    }
+
+    function cambiarPastel() {
+
+        const pastel = document.getElementById("pastelImg");
+        const texto = document.getElementById("textoPastel");
+
+        pastel.src = "imagenes/pastel2.png";
+
+        texto.innerHTML = "Pediste un deseo 💕✨";
+
+    }
+
+</script>
+
+        <div id="mensajeOculto">
+            Tiamomivida
+        </div>
+
+       <div class="pastel">
+
+    <h2>Sopla la velita</h2>
+
+    <img id="pastelImg"
+        src="imagenes/dinovela.png"
+        alt="Pastel dinosaurio"
+        onclick="cambiarPastel()">
+
+    <p id="textoPastel">
+        fidget spinosaurus tiene una sorpresa
+    </p>
+
+</div>
+
+<script>
+
+function cambiarPastel() {
+
+    const pastel = document.getElementById("pastelImg");
+    const texto = document.getElementById("textoPastel");
+
+    pastel.src = "imagenes/dinonovela.png";
+
+    texto.innerHTML = "Grrr ¿Qué pediste de deseo?";
+
+    pastel.style.transform = "scale(1.1)";
+
+}
+
+</script>
+    </section>
+
+    
+<img src="imagenes/dinobailando.gif" class="dino">
+
+    <footer>
+        <p>De Karlita <3</p>
+    </footer>
+
+    <script>
+
+        function mostrarMensaje() {
+
+            const mensaje = document.getElementById("mensajeOculto");
+
+            if (mensaje.style.display === "block") {
+                mensaje.style.display = "none";
+            } else {
+                mensaje.style.display = "block";
+            }
+
+        }
+
+    </script>
+</body>
+
+</html>

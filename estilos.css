@@ -1,0 +1,158 @@
+body {
+
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #b8f2d0, #cceeff);
+    overflow-x: hidden;
+}
+
+header {
+
+    text-align: center;
+    padding: 40px;
+    color: white;
+    background: linear-gradient(to right, #7bc96f, #6ec6ff);
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+header h1 {
+
+    font-size: 55px;
+    text-shadow: 3px 3px #5a8f52;
+}
+
+header p {
+
+    font-size: 20px;
+}
+.carta {
+border: 4px dashed #7bc96f;
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+background-color: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+.carta h2 {
+
+    color: #5f9c5f;
+    font-size: 40px;
+}
+.carta p {
+
+    font-size: 18px;
+    color: #444;
+}
+
+button {
+
+    background-color: #7bc96f;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+
+    background-color: #6ec6ff;
+    transform: scale(1.1);
+}
+
+#mensajeOculto {
+
+    display: none;
+    margin-top: 20px;
+    font-size: 24px;
+    color: #6fafc9;
+    animation: aparecer 1s;
+}
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+footer {
+
+    text-align: center;
+    padding: 30px;
+    color: #555;
+    font-size: 18px;
+}
+
+.pastel{
+
+    text-align: center;
+    margin-top: 40px;
+}
+
+.pastel img{
+
+    width: 300px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.pastel img:hover{
+
+    transform: scale(1.05);
+}
+
+.pastel h2{
+
+    color: #0a7034;
+}
+
+#textoPastel{
+
+    font-size: 20px;
+    color: #555;
+    margin-top: 15px;
+}
+
+body::before{
+
+    content: "🦕 🦖 🌿 ☁️";
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    font-size: 30px;
+    opacity: 0.3;
+}
+
+body::after{
+
+    content: "🌿 🦴 🐾";
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 30px;
+    opacity: 0.3;
+}
+
+.dino{
+
+    width: 200px;
+    display: block;
+    margin: auto;
+}
